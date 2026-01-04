@@ -1,0 +1,3 @@
+C:/Users/Amid/Desktop/Terminal_Based_Offline_Messenger/cmake-build-debug/CMakeFiles/Terminal_Based_Offline_Messenger.dir
+C:/Users/Amid/Desktop/Terminal_Based_Offline_Messenger/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Amid/Desktop/Terminal_Based_Offline_Messenger/cmake-build-debug/CMakeFiles/rebuild_cache.dir
